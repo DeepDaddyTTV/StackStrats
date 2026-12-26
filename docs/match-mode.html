@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Match Mode · StackStrats Wiki</title>
+<meta name="description" content="See your saved strategies for a site during a match, and find out where you win most.">
+<meta name="theme-color" content="#202125">
+<meta property="og:title" content="Match Mode · StackStrats Wiki">
+<meta property="og:description" content="See your saved strategies for a site during a match, and find out where you win most.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/crest.svg">
+<link rel="icon" type="image/svg+xml" href="assets/crest-light.svg" media="(prefers-color-scheme: light)">
+<link rel="preload" href="assets/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{if(localStorage.getItem("floorplan-wiki-theme")==="light") document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="wiki.css">
+<script src="wiki.js" defer></script>
+</head>
+<body class="article">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="mastinner">
+<button id="menu" class="square" aria-label="Browse guides" aria-haspopup="dialog"><svg aria-hidden="true" class="ico menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></button>
+<a class="brand" href="./" aria-label="StackStrats Wiki home"><svg aria-hidden="true" viewBox="0 0 100 100"><path class="crest-top" d="M50 2.64L9 21.5V38.64L48.5 56.81V41.81L24 30.54V29.6L50 17.64L91 36.5V21.5Z"/><path class="crest-bottom" d="M50 97.36L91 78.5V61.36L51.5 43.19V58.19L76 69.46V70.4L50 82.36L9 63.5V78.5Z"/></svg><span>StackStrats</span><em>Wiki</em></a>
+<button id="search" aria-haspopup="dialog" aria-label="Search the wiki"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><span>Search the wiki</span><kbd>Ctrl K</kbd></button>
+<button id="theme" class="square" title="Switch theme" aria-label="Switch theme"><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg></button>
+<a class="download" href="https://github.com/DeepDaddyTTV/StackStrats/releases/latest" aria-label="Download StackStrats"><svg aria-hidden="true" class="ico download-icon" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg><span>Download</span></a>
+</div></header>
+<main id="main" class="layout mint">
+ <nav class="chapters" aria-label="All guides"><a href="./" class="all"><svg aria-hidden="true" class="ico book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg>Wiki home</a><div class="blue"><h2><svg aria-hidden="true" class="ico compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</svg>Get started</h2><a href="quickstart.html">Your first strategy</a><a href="install.html">Install &amp; update</a><a href="library.html">Strategy library</a><a href="help.html">Troubleshooting</a><a href="changelog.html">Changelog</a></div><div class="purple"><h2><svg aria-hidden="true" class="ico map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" />
+</svg>Map editor</h2><a href="maps.html">Maps &amp; overlays</a><a href="drawing.html">Drawing &amp; routes</a><a href="editing.html">Selection &amp; layers</a><a href="workspace.html">Workspace &amp; controls</a></div><div class="red"><h2><svg aria-hidden="true" class="ico shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg>Squad setup</h2><a href="squad.html">Operators &amp; lineups</a><a href="surfaces.html">Walls &amp; hatches</a><a href="gadgets.html">Gadgets &amp; utility</a><a href="attack.html">Attack planning</a></div><div class="mint"><h2><svg aria-hidden="true" class="ico users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg>Team play</h2><a href="sessions.html">Live sessions</a><a href="phases.html">Phases &amp; duties</a><a href="rehearsal.html">Practice &amp; present</a><a href="export.html">Export &amp; import</a><a href="match-mode.html" aria-current="page">Match Mode</a></div></nav>
+ <article>
+ <div class="breadcrumb"><a href="./">Wiki</a><svg aria-hidden="true" class="ico chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" />
+</svg><span>Team play</span></div>
+ <h1>Match Mode</h1><p>See your saved strategies for a site during a match, and find out where you win most.</p>
+
+
+ <details class="local"><summary>On this page <svg aria-hidden="true" class="ico chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" />
+</svg></summary><nav aria-label="Sections"><a href="#open">Find your plan for a site</a><a href="#display">Use a second monitor</a><a href="#win-rates">See your win rates</a><a href="#siege">What StackStrats checks</a></nav></details>
+ <section><h2 id="open">Find your plan for a site<a class="anchor" href="#open" aria-label="Copy link to Find your plan for a site" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol><li>Choose <strong>Match Mode</strong> on the start screen or in the library.</li>
+<li>Pick the map, your side and the site. StackStrats can’t see the game, so you choose them yourself.</li>
+<li>Your strategies for that site show <a href="library.html#priority">first choice first</a>, then the newest. Choose one, then its floor and phase.</li></ol>
+<p>A site with nothing saved still shows its floor. Match Mode only reads your library, so you can’t change a strategy by accident. With StackStrats in front, press F6 to go back, F7 for previous, F8 for next and F9 to choose.</p></section>
+<section><h2 id="display">Use a second monitor<a class="anchor" href="#display" aria-label="Copy link to Use a second monitor" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>This part is in the Windows app. On a Mac, Match Mode stays inside the StackStrats window.</p>
+<ol><li>In Match Mode, choose your other monitor and select <strong>Show on display</strong>.</li>
+<li>Turn on <strong>Background shortcuts</strong> to steer it while Siege is in front.</li>
+<li>Hold Ctrl + Alt and press F6 Back, F7 Previous, F8 Next, F9 Choose or F10 Show or hide.</li></ol>
+<p>To use other keys, choose <strong>Change keys</strong> or open <a href="workspace.html#keybinds">Settings → Keybinds</a>. The display never takes the keyboard or mouse away from the game.</p></section>
+<section><h2 id="win-rates">See your win rates<a class="anchor" href="#win-rates" aria-label="Copy link to See your win rates" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><ol><li>Close Siege. In Match Mode, find <strong>Win rates from your replays</strong>.</li>
+<li>Paste the path of Siege’s MatchReplay folder and choose <strong>Turn on</strong>, or pick the folder StackStrats suggests.</li>
+<li>After each game, close Siege and open StackStrats. It reads each new round once.</li></ol>
+<p>You then see how often you won on each map, side and site. All playlists count together, except Team Deathmatch. Siege keeps only your most recent matches, so open StackStrats soon after you play.</p>
+<p>A round also goes on the record of the strategy Match Mode showed for at least 20 seconds of it. Untick <strong>Add each round to the record of the strategy that was on show</strong> to keep records yourself. <strong>Turn off</strong> stops the reading, and <strong>Clear win rates</strong> removes what was read.</p></section>
+<section><h2 id="siege">What StackStrats checks<a class="anchor" href="#siege" aria-label="Copy link to What StackStrats checks" title="Copy section link"><svg aria-hidden="true" class="ico link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" />
+  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" />
+  <path d="m9 15 6-6" />
+</svg></a></h2><p>StackStrats looks at the names of running programs to tell whether Siege or BattlEye is open. It never reads the game’s memory, screen or network traffic. It saves the match and round number, time, map, site, your squad’s operators and the result. It saves no player names, and nothing is uploaded.</p>
+<p>Ubisoft doesn’t approve third-party apps, so using StackStrats alongside Siege is at your own risk.</p></section>
+ 
+  <nav class="pager" aria-label="Change guide"><a class="back" href="export.html"><svg aria-hidden="true" class="ico arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg><span><small>Previous</small>Export &amp; import</span></a><a class="next" href="library.html"><span><small>Next</small>Strategy library</span><svg aria-hidden="true" class="ico arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></a></nav>
+ </article>
+ <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#open">Find your plan for a site</a><a href="#display">Use a second monitor</a><a href="#win-rates">See your win rates</a><a href="#siege">What StackStrats checks</a></nav>
+</main>
+<footer><div>
+<span>StackStrats <b>·</b> Wiki for <a href="https://github.com/DeepDaddyTTV/StackStrats/releases/tag/v0.0.44">v0.0.44</a></span>
+<nav aria-label="Resources"><a href="https://github.com/DeepDaddyTTV/StackStrats/releases">Release notes <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="https://github.com/DeepDaddyTTV/StackStrats">GitHub <svg aria-hidden="true" class="ico arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><a href="assets/credits.txt">Credits</a></nav>
+<small>© 2026 DeepDaddyTTV. <a href="https://github.com/DeepDaddyTTV/StackStrats/blob/main/LICENSE">All rights reserved.</a> Independent community project. Rainbow Six Siege and related artwork belong to Ubisoft and their respective owners.</small>
+</div></footer>
+<dialog id="drawer" aria-label="Browse guides"><div class="dialogtop"><a class="brand" href="./" aria-label="StackStrats Wiki home"><svg aria-hidden="true" viewBox="0 0 100 100"><path class="crest-top" d="M50 2.64L9 21.5V38.64L48.5 56.81V41.81L24 30.54V29.6L50 17.64L91 36.5V21.5Z"/><path class="crest-bottom" d="M50 97.36L91 78.5V61.36L51.5 43.19V58.19L76 69.46V70.4L50 82.36L9 63.5V78.5Z"/></svg><span>StackStrats</span><em>Wiki</em></a><button class="square close" aria-label="Close guides"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div id="drawer-links"></div></dialog>
+<dialog id="finder" aria-label="Search the wiki">
+<div class="dialogtop"><svg aria-hidden="true" class="ico search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg><input type="search" id="query" placeholder="Search guides and controls" aria-label="Search guides and controls" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="square close" aria-label="Close search"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+<p id="result-label" role="status"></p><div id="results"></div>
+</dialog>
+<dialog id="photo" aria-label="Screenshot preview"><div class="dialogtop"><p></p><button class="square enlarge" aria-label="Toggle image zoom"><svg aria-hidden="true" class="ico zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="11" x2="11" y1="8" y2="14" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg><svg aria-hidden="true" class="ico zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" />
+  <line x1="21" x2="16.65" y1="21" y2="16.65" />
+  <line x1="8" x2="14" y1="11" y2="11" />
+</svg></button><button class="square close" aria-label="Close preview"><svg aria-hidden="true" class="ico x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div><div class="pan"><img alt=""></div></dialog>
+<div role="status" id="status"></div></body></html>
