@@ -22,9 +22,9 @@
   --text: #f2f6fc;
   --ink: #cdd6e4;
   --muted: #a4afbf;
-  --brand: #2199ef;
-  --link: #66bfff;
-  --tint: #20364a;
+  --brand: #ff7a2e;
+  --link: #ff7a2e;
+  --tint: #3f2d26;
   --top: 72px;
   --margin: clamp(26px, 5vw, 84px);
   --frame: 1216px;
@@ -47,12 +47,12 @@
   --text: #172232;
   --ink: #354459;
   --muted: #56677c;
-  --brand: #36a9fb;
-  --link: #0065b8;
-  --tint: #e1f1ff;
+  --brand: #ff7a2e;
+  --link: #b84f00;
+  --tint: #fdf3ed;
 }
 .blue {
-  --tone: #5abaff;
+  --tone: #ff7a2e;
 }
 .purple {
   --tone: #ba9aff;
@@ -64,7 +64,7 @@
   --tone: #54dfbf;
 }
 [data-theme="light"] .blue {
-  --tone: #0069b8;
+  --tone: #b84f00;
 }
 [data-theme="light"] .purple {
   --tone: #7344be;
@@ -97,8 +97,8 @@ body {
   flex-direction: column;
 }
 ::selection {
-  background: #2380d1;
-  color: white;
+  background: #ff7a2e;
+  color: #070b0f;
 }
 button,
 input {
@@ -200,26 +200,15 @@ footer nav {
   line-height: 1;
 }
 .brand > svg {
-  width: 32px;
-  height: 32px;
-}
-.brand span {
-  font: 800 25px/1 var(--display);
-  letter-spacing: 0.025em;
-}
-.crest-top {
-  fill: #ff7a2e;
-}
-.crest-bottom {
+  width: auto;
+  height: 38px;
   fill: #f2f6fc;
 }
-[data-theme="light"] .brand > svg {
-  background: linear-gradient(160deg, #ff8a3d, #ee5a17);
-  border-radius: 23%;
-  box-sizing: border-box;
-  padding: 4.5px;
+.logo-top,
+.logo-strats {
+  fill: #ff7a2e;
 }
-[data-theme="light"] :is(.crest-top, .crest-bottom) {
+[data-theme="light"] :is(.brand > svg, .logo-top) {
   fill: #17181b;
 }
 .brand em {
@@ -296,11 +285,11 @@ kbd {
   padding: 0 16px;
   min-height: 40px;
   background: var(--brand);
-  color: #071521;
+  color: #070b0f;
 }
 .download:hover,
 .primary:hover {
-  background: #57bdff;
+  background: #ff955b;
 }
 .download .ico,
 .actions .ico {
@@ -351,7 +340,7 @@ kbd {
   max-width: 100%;
 }
 .eyebrow {
-  color: #78c7ff;
+  color: #ff7a2e;
   font-size: 12px;
   text-transform: uppercase;
   font-weight: 740;
@@ -1277,12 +1266,8 @@ body:has(dialog[open]) {
   .pager {
     gap: 10px;
   }
-  .brand svg {
-    width: 26px;
-    height: 28px;
-  }
-  .brand span {
-    font-size: 21px;
+  .brand > svg {
+    height: 32px;
   }
   .brand {
     gap: 7px;
@@ -1382,8 +1367,8 @@ body:has(dialog[open]) {
   .hero p {
     font-size: 14px;
   }
-  .mastinner .brand span {
-    font-size: 19px;
+  .mastinner .brand > svg {
+    height: 30px;
   }
 }
 @media (max-width: 369px) {
@@ -1400,15 +1385,8 @@ body:has(dialog[open]) {
   .hero {
     min-height: 366px;
   }
-  .mastinner .brand span {
-    font-size: 17px;
-  }
-  .mastinner .brand svg {
-    width: 20px;
-    height: 20px;
-  }
-  [data-theme="light"] .mastinner .brand svg {
-    padding: 3px;
+  .mastinner .brand > svg {
+    height: 26px;
   }
   .mastinner {
     gap: 0;

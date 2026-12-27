@@ -1,4 +1,4 @@
-<p align="center"><img src="crest.svg" alt="StackStrats crest, an S made of two stacked floors" width="108" height="108"></p>
+<p align="center"><img src="crest.svg" alt="StackStrats logo, an S made of two slanted strokes" width="108" height="108"></p>
 
 <h1 align="center">StackStrats</h1>
 
