@@ -32,4 +32,4 @@ These are development builds. Windows installers are unsigned and Mac builds are
 
 StackStrats is an independent community tool. Ubisoft does not sponsor or endorse it. Rainbow Six Siege, game artwork and trademarks belong to their respective owners. The app includes credits and third-party license notices.
 
-**Copyright © 2026 DeepDaddyTTV. All rights reserved.** See the [rights notice](LICENSE).
+**Copyright © 2026 DeepDaddyTTV, LLC. All rights reserved.** See the [rights notice](LICENSE).
